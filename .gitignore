@@ -32,3 +32,25 @@ coverage/
 *.njsproj
 *.sln
 *.sw?
+
+
+# Local uploads/temp media
+/backend/uploads/*
+!/backend/uploads/.gitkeep
+
+# Tool caches
+.cache/
+.vite/
+.turbo/
+.nyc_output/
+.eslintcache
+.prettiercache
+
+# Private keys/certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Runtime files
+*.pid
