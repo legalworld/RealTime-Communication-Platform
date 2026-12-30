@@ -46,7 +46,7 @@ const sendOtpToEmail = async (email, otp) => {
   `;
 
   await transporter.sendMail({
-    from: `whatsapp web < ${process.env.EMAIL_USER}`,
+    from: `whatsapp web <${process.env.EMAIL_USER}>`,
     to: email,
     subject: "your whatsapp verification code",
     html,
